@@ -35,6 +35,7 @@ If `effective_cache_hit_ratio < 0.80` during single-repo coding, check two culpr
 
 ## Companion Benchmarks, Architecture Deck & Technical Podcast
 
+* **CERN Zenodo Peer-Accessible Benchmark Report & 22-Model CSV Dataset (`DOI`)**: [`10.5281/zenodo.25042896`](https://doi.org/10.5281/zenodo.25042896) · [Architecture Presentation Deck (`10.5281/zenodo.25043635`)](https://doi.org/10.5281/zenodo.25043635)
 * **2026 Coding Agent Token Cost & LLM Gateway Matrix (Notion)**: [Interactive 21-Model & 5-Gateway Benchmark Matrix](https://complex-coyote-0b5.notion.site/2026-Coding-Agent-Token-Cost-LLM-Gateway-Benchmark-Matrix-4329b39c60bb807aa34cc9d3c70d566c)
 * **Monthly Engineering Notes & HTML Archive (Buttondown)**: [ProxyStacks Engineering Notes (`buttondown.com/proxystacks`)](https://buttondown.com/proxystacks) · [Issue #1 — December 2026 LLM Coding Agent Cost Benchmark](https://buttondown.com/proxystacks/archive/december-2026-llm-coding-agent-cost-benchmark-3428/)
 * **8-Card Architecture & Failover Deck (Gamma)**: [Fixing Claude Code HTTP 529 & Cutting Coding Agent Token Spend by 60%](https://fixing-claude-code-http--2cyjiv5.gamma.site/)
