@@ -30,3 +30,17 @@ effective_cache_hit_ratio = cached_input_tokens / total_input_tokens
 If `effective_cache_hit_ratio < 0.80` during single-repo coding, check two culprits:
 1. **Volatile bytes at token index `0`** (such as injecting `new Date().toISOString()` at the top of `SOUL.md` or system prompts).
 2. **Upstream load-balancer hopping** across unpinned aggregator backends.
+
+---
+
+## Companion Benchmarks, Architecture Deck & Technical Podcast
+
+* **2026 Coding Agent Token Cost & LLM Gateway Matrix (Notion)**: [Interactive 21-Model & 5-Gateway Benchmark Matrix](https://complex-coyote-0b5.notion.site/2026-Coding-Agent-Token-Cost-LLM-Gateway-Benchmark-Matrix-4329b39c60bb807aa34cc9d3c70d566c)
+* **8-Card Architecture & Failover Deck (Gamma)**: [Fixing Claude Code HTTP 529 & Cutting Coding Agent Token Spend by 60%](https://fixing-claude-code-http--2cyjiv5.gamma.site/)
+* **Agentic Engineering & LLM Cost Notes (Spotify Technical Podcast)**:
+  * [Podcast Show Home on Spotify](https://open.spotify.com/show/02yIl4W6Q6w4TESzi8BJdA)
+  * [EP01 — Why Auto-Routed LLM Gateways Break Claude Code 90% Prompt Caching (Real Token Math)](https://open.spotify.com/episode/4FAMGXTI2Frfvix1idCDZm)
+  * [EP02 — How to Run OpenClaw & OpenCode 24/7 Without Burning API Credits (Heartbeat & Subagent Splitting)](https://open.spotify.com/episode/2mZ06DwX6WfdIExVCKZdkT)
+* **Open-Source Specifications & MCP Inspector**:
+  * [GitHub Source & JSONC Templates (`proxystacksLab/coding-agent-routing-handbook`)](https://github.com/proxystacksLab/coding-agent-routing-handbook)
+  * [Live Rate & Cache MCP Server (`@proxystacks/mcp-server`)](https://github.com/proxystacksLab/mcp-server)
